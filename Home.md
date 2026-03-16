@@ -13,12 +13,12 @@ This Wiki documents the internal architecture, packaging system, internationaliz
 
 Main characteristics:
 
-• Desktop application
-• Python language
-• Tkinter graphical interface
-• SQLite database
-• No external dependencies required at runtime
-• Portable architecture
+• Desktop application  
+• Python language  
+• Tkinter graphical interface  
+• SQLite database  
+• No external dependencies required at runtime  
+• Portable architecture  
 
 DataFlow is designed to work in corporate environments where installation of complex software stacks is often restricted.
 
@@ -34,13 +34,13 @@ Windows
 
 Linux
 
-* Debian package (.deb)
-* Portable AppImage
+* Debian package (.deb)  
+* Portable AppImage  
 
 Future possibilities:
 
-* APT repository distribution
-* additional Linux packaging formats
+* APT repository distribution  
+* additional Linux packaging formats  
 
 ---
 
