@@ -1,5 +1,3 @@
-# Core Modules
-
 This page describes the primary modules responsible for the core functionality of the application.
 
 ---
