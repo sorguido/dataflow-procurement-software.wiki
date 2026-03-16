@@ -1,128 +1,71 @@
 # Architecture
 
-This page describes the internal structure of the DataFlow application.
+This page describes the high-level architecture of the DataFlow application.
 
-The application follows a **simple modular architecture** centered around a main execution script and several supporting modules.
+The application originally started as a monolithic Python script of approximately **8500 lines** and was later refactored into a modular architecture.
+
+The refactoring aimed to improve:
+
+- maintainability
+- readability
+- extensibility
+- developer onboarding
 
 ---
 
-# Main entry point
+# High-level structure
 
-Main executable script:
+The project is organized into multiple functional layers.
 
-DataFlow.py
+```
+Application bootstrap
+Core modules
+Utilities
+Services
+Database helpers
+User interface
+Resources
+```
+
+---
+
+# Application entry point
+
+Main file:
+
+```
+DataFlow 2.0.0.py
+```
+
+This file acts as the **application bootstrap**.
 
 Responsibilities:
 
-• application startup  
-• initialization of GUI  
-• loading resources  
-• coordinating modules  
-• handling application lifecycle  
-
-The script launches the Tkinter interface and manages the overall flow of the application.
-
----
-
-# Core modules
-
-database_manager.py
-
-Responsibilities:
-
-• create database connection  
-• initialize SQLite schema  
-• execute queries  
-• manage data persistence  
-
-The database manager isolates database logic from the GUI layer.
+- application startup
+- logging configuration
+- configuration loading
+- initialization of internationalization
+- loading application services
+- launching the main user interface
 
 ---
 
-resource_utils.py
+# Application startup flow
 
-Utility module responsible for locating application resources.
+The logical startup sequence follows this order.
 
-Problem solved:
+```
+initialize application
+↓
+load configuration
+↓
+initialize i18n
+↓
+initialize services
+↓
+launch MainWindow
+```
 
-When the application is packaged (deb, AppImage, etc.), the filesystem layout changes compared to development environment.
+The entry point should remain as lightweight as possible and should primarily orchestrate the application initialization.
 
-This module resolves paths for:
-
-• resources  
-• documentation  
-• locale files  
-• database files  
-
-Typical tasks:
-
-* detect runtime path  
-* detect packaged environment  
-* return correct absolute resource paths  
-
----
-
-# Resources
-
-The application uses multiple resource folders.
-
-locale/
-
-Contains translation files used by gettext.
-
-docs/
-
-Documentation and reference material bundled with the application.
-
-add_data/
-
-Additional data resources used by the application.
-
-These resources must be correctly located both in development mode and installed mode.
-
----
-
-# Graphical Interface
-
-GUI framework:
-
-Tkinter
-
-Reasons for choosing Tkinter:
-
-• built-in Python library  
-• no external GUI dependencies  
-• high portability  
-• stable across platforms  
-
-The GUI layer communicates with the database manager to display and modify data.
-
----
-
-# Database
-
-Database system:
-
-SQLite
-
-Reasons:
-
-• embedded database  
-• no server required  
-• extremely portable  
-• reliable for local applications  
-
-Database file is stored locally and accessed directly by the application.
-
----
-
-# Design philosophy
-
-The architecture prioritizes:
-
-• clarity over complexity  
-• minimal dependencies  
-• easy debugging  
-• straightforward packaging  
-
-The goal is to keep the application understandable even after long development pauses.
+Application logic should be implemented in separate modules.
