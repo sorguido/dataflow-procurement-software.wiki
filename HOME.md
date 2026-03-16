@@ -1,84 +1,116 @@
-# DataFlow Wiki
+# DataFlow – Developer Wiki
 
 Technical documentation for the **DataFlow – Procurement Software** project.
 
-DataFlow is a desktop application developed in **Python using Tkinter**, designed to support procurement and purchasing workflows.
-The application is distributed for **Windows and Linux** and uses **SQLite** as embedded database.
+This Wiki documents the internal architecture of the DataFlow codebase and provides guidance for developers who want to understand, maintain, or contribute to the project.
 
-This Wiki documents the internal architecture, packaging system, internationalization, and technical decisions made during development.
+The content is derived from the original Developer Guide and reorganized into a structured Wiki.
 
 ---
 
 # Project overview
 
-Main characteristics:
+DataFlow is a desktop application written in **Python** using **Tkinter** for the graphical interface and **SQLite** as the database backend.
 
-• Desktop application  
-• Python language  
-• Tkinter graphical interface  
-• SQLite database  
-• No external dependencies required at runtime  
-• Portable architecture  
+The software is designed to support procurement workflows and RFQ (Request for Quotation) processes.
 
-DataFlow is designed to work in corporate environments where installation of complex software stacks is often restricted.
+Main functional areas include:
 
----
-
-# Supported platforms
-
-Current supported distributions:
-
-Windows
-
-* Microsoft Store package
-
-Linux
-
-* Debian package (.deb)  
-* Portable AppImage  
-
-Future possibilities:
-
-* APT repository distribution  
-* additional Linux packaging formats  
+- RFQ creation and management
+- supplier quotations
+- document attachments
+- Excel import/export
+- SQDC analysis
+- multilingual interface
 
 ---
 
-# Repository structure (high level)
+# Technology stack
 
-The repository contains:
+Language  
+Python
 
-Application source code  
-Database management modules  
-Resource folders  
-Localization files  
-Packaging scripts  
+GUI  
+Tkinter
+
+Database  
+SQLite
+
+Internationalization  
+gettext
 
 ---
 
-# Wiki sections
+# Distribution
+
+The application is distributed on multiple platforms.
+
+Windows  
+Microsoft Store package.
+
+Linux  
+Debian package (.deb)  
+AppImage portable executable.
+
+---
+
+# Repository structure
+
+```
+dataflow/
+│
+├─ DataFlow 2.0.0.py
+├─ constants.py
+├─ database_manager.py
+│
+├─ utils/
+├─ services/
+├─ database/
+├─ ui/
+│   ├─ dialogs/
+│   └─ windows/
+│
+├─ locale/
+├─ docs/
+└─ add_data/
+```
+
+---
+
+# Wiki contents
 
 Architecture  
-Detailed explanation of the application internal structure.  
+Application structure and startup flow.
 
-Distribution  
-Description of packaging and installation systems.  
+Core Modules  
+Main modules responsible for application logic.
 
-Translations  
-Explanation of the gettext internationalization system.  
+Utilities  
+Reusable helper modules.
 
-Development Notes  
-Technical lessons learned during development and packaging.  
+Services and Database  
+Operational services and database helpers.
 
----
+User Interface  
+Structure of UI windows and dialogs.
 
-# Philosophy of the project
+Internationalization  
+Language and translation system.
 
-DataFlow follows a few core principles:
+Attachments and File Management  
+Handling of RFQ attachments and documents.
 
-• simplicity of deployment  
-• minimal external dependencies  
-• portability across operating systems  
-• maintainability of Python codebase  
+Refactoring History  
+History of architectural changes.
 
-The goal is to keep the application easy to install and maintain even in restricted IT environments.
+Development Guidelines  
+Coding guidelines for contributors.
+
+Testing Strategy  
+Manual testing checklist.
+
+Versioning  
+Project versioning model.
+
+Contributing  
+How to contribute to the project.
