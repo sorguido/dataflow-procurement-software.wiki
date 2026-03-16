@@ -14,11 +14,11 @@ DataFlow.py
 
 Responsibilities:
 
-• application startup
-• initialization of GUI
-• loading resources
-• coordinating modules
-• handling application lifecycle
+• application startup  
+• initialization of GUI  
+• loading resources  
+• coordinating modules  
+• handling application lifecycle  
 
 The script launches the Tkinter interface and manages the overall flow of the application.
 
@@ -30,10 +30,10 @@ database_manager.py
 
 Responsibilities:
 
-• create database connection
-• initialize SQLite schema
-• execute queries
-• manage data persistence
+• create database connection  
+• initialize SQLite schema  
+• execute queries  
+• manage data persistence  
 
 The database manager isolates database logic from the GUI layer.
 
@@ -49,16 +49,16 @@ When the application is packaged (deb, AppImage, etc.), the filesystem layout ch
 
 This module resolves paths for:
 
-• resources
-• documentation
-• locale files
-• database files
+• resources  
+• documentation  
+• locale files  
+• database files  
 
 Typical tasks:
 
-* detect runtime path
-* detect packaged environment
-* return correct absolute resource paths
+* detect runtime path  
+* detect packaged environment  
+* return correct absolute resource paths  
 
 ---
 
@@ -90,10 +90,10 @@ Tkinter
 
 Reasons for choosing Tkinter:
 
-• built-in Python library
-• no external GUI dependencies
-• high portability
-• stable across platforms
+• built-in Python library  
+• no external GUI dependencies  
+• high portability  
+• stable across platforms  
 
 The GUI layer communicates with the database manager to display and modify data.
 
@@ -107,10 +107,10 @@ SQLite
 
 Reasons:
 
-• embedded database
-• no server required
-• extremely portable
-• reliable for local applications
+• embedded database  
+• no server required  
+• extremely portable  
+• reliable for local applications  
 
 Database file is stored locally and accessed directly by the application.
 
@@ -120,9 +120,9 @@ Database file is stored locally and accessed directly by the application.
 
 The architecture prioritizes:
 
-• clarity over complexity
-• minimal dependencies
-• easy debugging
-• straightforward packaging
+• clarity over complexity  
+• minimal dependencies  
+• easy debugging  
+• straightforward packaging  
 
 The goal is to keep the application understandable even after long development pauses.
