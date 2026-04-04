@@ -66,7 +66,7 @@ La lingua viene salvata nel file `config.ini` alla voce `language`. Al riavvio, 
 
 ## File di configurazione
 
-Le impostazioni dell'applicazione sono salvate nel file `config.ini`. Questo file si trova nella stessa cartella del file Log. Le sezioni principali sono:
+Le impostazioni dell'applicazione sono salvate nel file `config.ini`. Questo file si trova nella stessa cartella dei file Log. Le sezioni principali sono:
 
 | Sezione | Contenuto |
 |---------|-----------|

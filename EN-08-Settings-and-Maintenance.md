@@ -66,7 +66,7 @@ The language is saved in `config.ini` under the `language` key. After restarting
 
 ## Configuration File
 
-Application settings are stored in the `config.ini` file, located in the same folder of Log file. The main sections are:
+Application settings are stored in the `config.ini` file, located in the same folder of Log files. The main sections are:
 
 | Section | Content |
 |---------|---------|
