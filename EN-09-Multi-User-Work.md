@@ -15,7 +15,7 @@ DataFlow supports concurrent use by multiple users on the same database. The mec
 On a network path accessible to all users (e.g. `\\server\DataFlow\`), create the following structure:
 
 ```
-DataFlow\
+DataFlow_user\
 ├── Database\
 └── Attachments\
 ```

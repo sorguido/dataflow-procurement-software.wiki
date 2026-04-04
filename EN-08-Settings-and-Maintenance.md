@@ -19,7 +19,7 @@ The **"DataFlow Standard Location"** section shows the path of the active folder
 3. Click **OK**.
 4. A message informs you that the application must be restarted for the change to take effect.
 
-> **Warning:** changing the location does **not** automatically copy the existing database. Before restarting, manually copy the entire `DataFlow/` folder to the new location.
+> **Warning:** changing the location does **automatically copy** the existing database.
 
 ---
 
@@ -66,7 +66,7 @@ The language is saved in `config.ini` under the `language` key. After restarting
 
 ## Configuration File
 
-Application settings are stored in the `config.ini` file, located in the same folder as the database (`DataFlow/`). The main sections are:
+Application settings are stored in the `config.ini` file, located in the same folder of Log file. The main sections are:
 
 | Section | Content |
 |---------|---------|

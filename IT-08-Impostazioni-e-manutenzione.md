@@ -19,7 +19,7 @@ Nella sezione **"Posizione DataFlow Standard"** è indicato il percorso della ca
 3. Fare clic su **OK**.
 4. Un messaggio avvisa che è necessario riavviare l'applicazione per rendere effettiva la modifica.
 
-> **Attenzione:** cambiare posizione **non copia** automaticamente il database esistente. Prima di riavviare, copiare manualmente l'intera cartella `DataFlow/` nella nuova posizione.
+> **Attenzione:** cambiare posizione **copia** automaticamente il database esistente.
 
 ---
 
@@ -66,7 +66,7 @@ La lingua viene salvata nel file `config.ini` alla voce `language`. Al riavvio, 
 
 ## File di configurazione
 
-Le impostazioni dell'applicazione sono salvate nel file `config.ini`. Questo file si trova nella stessa cartella del database (`DataFlow/`). Le sezioni principali sono:
+Le impostazioni dell'applicazione sono salvate nel file `config.ini`. Questo file si trova nella stessa cartella del file Log. Le sezioni principali sono:
 
 | Sezione | Contenuto |
 |---------|-----------|

@@ -15,7 +15,7 @@ DataFlow supporta il lavoro contemporaneo di più utenti sullo stesso database. 
 Su un percorso di rete accessibile a tutti gli utenti (es. `\\server\DataFlow\`), creare la struttura:
 
 ```
-DataFlow\
+DataFlow_user\
 ├── Database\
 └── Attachments\
 ```
