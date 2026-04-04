@@ -7,7 +7,7 @@ DataFlow è un'applicazione desktop per la gestione delle attività dell'ufficio
 ## Indice della guida
 
 | # | Sezione | Argomento |
-|---|---------|-----------|
+|:---:|---------|-----------|
 | 1 | [Primi passi](01-Primi-passi.md) | Installazione, primo avvio, identità utente |
 | 2 | [Schermata principale](02-Schermata-principale.md) | Layout, barra degli strumenti, ricerca, filtri, tab |
 | 3 | [Creare una nuova RdO](03-Creare-una-nuova-RdO.md) | Tipi di RdO, inserimento articoli, importazione da Excel |
