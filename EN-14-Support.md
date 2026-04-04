@@ -14,7 +14,7 @@ v2.1.0 - Developed by Guido Sorarù © 2025–2026
 
 DataFlow is an open-source project. Bug reports and feature requests should be submitted on GitHub in the **Issues** section:
 
-**GitHub Repository:** [github.com/guidosoraru/dataflow](https://github.com/guidosoraru/dataflow) *(verify the current link in the application footer)*
+**GitHub Repository:** [github.com/guidosoraru/dataflow](https://github.com/sorguido/dataflow-procurement-software/issues)
 
 ### How to write a useful bug report
 
@@ -46,7 +46,7 @@ The GPLv3 licence guarantees the freedom to use, study, modify, and distribute t
 
 ## Updates
 
-DataFlow does not update automatically. To check whether a newer version is available, visit the GitHub repository listed above.
+If DataFlow does not update automatically. To check whether a newer version is available, visit the GitHub repository listed above.
 
 Before installing an update:
 
