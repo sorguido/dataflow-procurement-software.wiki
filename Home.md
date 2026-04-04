@@ -2,8 +2,8 @@
 
 ## Select Language
 
-- 🇬🇧 [English Documentation](EN-01-Getting-Started)
-- 🇮🇹 [Documentazione Italiana](IT-01-Primi-passi)
+- 🇬🇧 [English Documentation](EN-Home)
+- 🇮🇹 [Documentazione Italiana](IT-Home)
 
 ---
 
