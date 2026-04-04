@@ -38,7 +38,7 @@ Per richieste specifiche non adatte a un issue pubblico (es. uso aziendale, pers
 
 ## Licenza
 
-DataFlow è rilasciato sotto licenza **GNU General Public License v3 (GPLv3)**. I dettagli completi sono visibili facendo clic su **≡ License** nella barra degli strumenti dell'applicazione.
+DataFlow è rilasciato sotto licenza **GNU General Public License v3 (GPLv3)**. I dettagli completi sono visibili facendo clic su **≡ Licenza** nella barra degli strumenti dell'applicazione.
 
 La licenza GPLv3 garantisce la libertà di utilizzare, studiare, modificare e distribuire il software, a condizione che le versioni derivate siano distribuite con la stessa licenza.
 
