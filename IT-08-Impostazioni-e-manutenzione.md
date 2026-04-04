@@ -86,3 +86,6 @@ I log di diagnostica vengono scritti automaticamente in:
 - **Linux:** `~/.local/share/DataFlow/dataflow.log`
 
 Vedere la sezione [Log e diagnostica](IT-13-Log-e-diagnostica) per maggiori dettagli.
+
+---
+[← Pagina precedente](IT-07-KPI-Dashboard) | [Pagina successiva →](IT-09-Lavoro-multiutente)

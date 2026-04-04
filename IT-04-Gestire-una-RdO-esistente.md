@@ -156,3 +156,6 @@ Per condividere il confronto prezzi con colleghi o responsabili:
 4. Il file Excel viene generato con intestazioni in grassetto e sfondo grigio, prezzi formattati, e una colonna per ciascun fornitore.
 
 Il pulsante **📊 Export Excel** nella barra degli strumenti principale esporta invece **tutte** le RdO del database in un unico file.
+
+---
+[← Pagina precedente](IT-03-Creare-una-nuova-RdO) | [Pagina successiva →](IT-05-Analisi-SQDC)

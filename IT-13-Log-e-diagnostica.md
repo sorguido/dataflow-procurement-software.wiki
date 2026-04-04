@@ -94,3 +94,5 @@ Quando si segnala un problema al supporto tecnico:
 4. Allegare il file `dataflow.log` alla segnalazione (non copiare solo poche righe: l'intero file è utile per il contesto).
 
 Vedere la sezione [Supporto](IT-14-Supporto) per i recapiti di segnalazione.
+---
+[← Pagina precedente](IT-12-Glossario) | [Pagina successiva →](IT-14-Supporto)

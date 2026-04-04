@@ -156,3 +156,6 @@ To share the price comparison with colleagues or management:
 4. The Excel file is generated with bold headers, grey background, formatted prices, and one column per supplier.
 
 The **📊 Export Excel** button in the main toolbar exports **all** RFQs in the database into a single file.
+
+---
+[← Previous page](EN-03-Create-a-New-RFQ) | [Next page →](EN-05-SQDC-Analysis)

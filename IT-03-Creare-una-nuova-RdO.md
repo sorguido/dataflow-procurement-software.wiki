@@ -151,3 +151,6 @@ Quando viene emesso un ordine di acquisto a seguito della RdO:
 5. Fare clic su **Chiudi** per salvare.
 
 È possibile inserire più ordini per la stessa RdO (uno per fornitore o per tranche).
+
+---
+[← Pagina precedente](IT-02-Schermata-principale) | [Pagina successiva →](IT-04-Gestire-una-RdO-esistente)

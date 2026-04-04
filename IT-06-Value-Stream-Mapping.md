@@ -189,3 +189,6 @@ Quando si modifica un evento, DataFlow **ricalcola e ricrea automaticamente** tu
 ## Visualizzare un evento di un altro utente
 
 Gli eventi di altri utenti sono visibili nell'elenco ma si aprono in **modalità sola lettura**. Viene mostrata la finestra con tutti i dati, ma i campi sono disabilitati e l'unico pulsante disponibile è **✖ Chiudi**.
+
+---
+[← Pagina precedente](IT-05-Analisi-SQDC) | [Pagina successiva →](IT-07-KPI-Dashboard)
