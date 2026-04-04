@@ -85,4 +85,4 @@ I log di diagnostica vengono scritti automaticamente in:
 - **Windows:** `%LOCALAPPDATA%\DataFlow\dataflow.log`
 - **Linux:** `~/.local/share/DataFlow/dataflow.log`
 
-Vedere la sezione [Log e diagnostica](13-Log-e-diagnostica.md) per maggiori dettagli.
+Vedere la sezione [Log e diagnostica](IT-13-Log-e-diagnostica) per maggiori dettagli.

@@ -24,7 +24,7 @@ Includere sempre:
 2. **Sistema operativo** (es. Windows 11 64-bit, Ubuntu 22.04)
 3. **Descrizione del problema**: cosa si stava facendo, cosa è successo, cosa ci si aspettava invece.
 4. **Passaggi per riprodurre il problema** (se noti).
-5. **File di log**: allegare il file `dataflow.log` (vedere [Log e diagnostica](13-Log-e-diagnostica.md) per la posizione).
+5. **File di log**: allegare il file `dataflow.log` (vedere [Log e diagnostica](IT-13-Log-e-diagnostica) per la posizione).
 
 ---
 
