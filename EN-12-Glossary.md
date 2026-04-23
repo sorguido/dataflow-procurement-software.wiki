@@ -49,8 +49,8 @@ Total annual expenditure with a supplier, used as the calculation base for savin
 **SQDC**  
 A multi-criteria evaluation framework: Safety, Quality, Delivery, Cost. Used to compare suppliers in a structured and objective way.
 
-**Subcontracting**  
-A supply type in which the raw material is provided by the buying company and the supplier performs only the processing or manufacturing work. Corresponds to the "Subcontracting" RFQ type in DataFlow.
+**Work Order**  
+A supply type in which the raw material is provided by the buying company and the supplier performs only the processing or manufacturing work. Corresponds to the "Work Order" RFQ type in DataFlow.
 
 ---
 
@@ -82,6 +82,3 @@ In the context of DataFlow, this refers to the procurement value-tracking module
 
 **WAL (Write-Ahead Log)**  
 An operating mode of the SQLite database engine that allows multiple users to read simultaneously while one user writes. It ensures data consistency in shared multi-user environments without requiring a dedicated database server.
-
----
-[← Previous page](EN-11-Best-Practices) | [Next page →](EN-13-Logs-and-Diagnostics)

@@ -55,7 +55,7 @@ To use a shared network folder (for multi-user work):
 
 > After changing the location, the existing database is **not moved automatically**. Before restarting, manually copy the entire `DataFlow/` folder to the new location — otherwise the application will create a new, empty database.
 
-See the [Multi-User Work](EN-09-Multi-User-Work) section for full instructions.
+See the [Multi-User Work](09-Multi-User-Work.md) section for full instructions.
 
 ---
 
@@ -74,7 +74,4 @@ To get familiar with the application, here is how to create your first Request f
 
 ## Subsequent Launches
 
-From the second launch onwards, DataFlow opens directly to the main screen without asking for your identity again. The application remembers the database location and the selected language.
-
----
-[Next page →](EN-02-Main-Screen)
+From the second launch onwards, DataFlow opens directly to the main screen without asking for your identity again. The application remembers the database location and the selected language and currency.

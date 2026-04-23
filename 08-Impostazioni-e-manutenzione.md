@@ -19,7 +19,7 @@ Nella sezione **"Posizione DataFlow Standard"** è indicato il percorso della ca
 3. Fare clic su **OK**.
 4. Un messaggio avvisa che è necessario riavviare l'applicazione per rendere effettiva la modifica.
 
-> **Attenzione:** cambiare posizione **copia** automaticamente il database esistente.
+> **Attenzione:** cambiare posizione **non copia** automaticamente il database esistente. Prima di riavviare, copiare manualmente l'intera cartella `DataFlow/` nella nuova posizione.
 
 ---
 
@@ -52,25 +52,31 @@ Le impostazioni vengono salvate nel file `config.ini` nella sezione `[AutoBackup
 
 ---
 
-## Lingua dell'interfaccia
+## Lingua e valuta
 
 1. Nel menu a tendina **"Lingua"**, selezionare:
    - **Italiano**
    - **English**
-2. Fare clic su **💾 Salva Lingua**.
-3. Un messaggio avvisa che il cambio di lingua richiede il riavvio dell'applicazione.
+2. Nel menu a tendina **"Valuta"**, selezionare:
+   - **Nessuna**
+   - **EUR**
+   - **USD**
+   - **GBP**
+   - **CHF**
+3. Fare clic su **💾 Salva Impostazioni**.
+4. Un messaggio avvisa che il cambio richiede il riavvio dell'applicazione.
 
-La lingua viene salvata nel file `config.ini` alla voce `language`. Al riavvio, tutti i menu, le etichette e le finestre verranno mostrate nella lingua selezionata.
+Lingua e valuta vengono salvate nel file `config.ini`. Al riavvio, la lingua selezionata viene applicata all'interfaccia e la valuta scelta viene usata dove applicabile per la formattazione degli importi.
 
 ---
 
 ## File di configurazione
 
-Le impostazioni dell'applicazione sono salvate nel file `config.ini`. Questo file si trova nella stessa cartella dei file Log. Le sezioni principali sono:
+Le impostazioni dell'applicazione sono salvate nel file `config.ini`. Questo file si trova nella stessa cartella del database (`DataFlow/`). Le sezioni principali sono:
 
 | Sezione | Contenuto |
 |---------|-----------|
-| `[Settings]` | Lingua, percorso database, coefficiente finanziario pagamenti |
+| `[Settings]` | Lingua, valuta, percorso database, coefficiente finanziario pagamenti |
 | `[AutoBackup]` | Attivazione, ora, cartella destinazione backup |
 | `[User]` | Nome, cognome, nome utente generato |
 
@@ -85,7 +91,4 @@ I log di diagnostica vengono scritti automaticamente in:
 - **Windows:** `%LOCALAPPDATA%\DataFlow\dataflow.log`
 - **Linux:** `~/.local/share/DataFlow/dataflow.log`
 
-Vedere la sezione [Log e diagnostica](IT-13-Log-e-diagnostica) per maggiori dettagli.
-
----
-[← Pagina precedente](IT-07-KPI-Dashboard) | [Pagina successiva →](IT-09-Lavoro-multiutente)
+Vedere la sezione [Log e diagnostica](13-Log-e-diagnostica.md) per maggiori dettagli.

@@ -115,6 +115,8 @@ The Derisking tab does not record economic events; instead, it builds a **regist
 2. Click **➕ New Event**.
 3. The **"New Supplier"** window opens.
 
+While typing in the **Supplier** field, DataFlow can suggest names already present in RFQs or Derisking. If the entered name is very similar to an existing one, a non-blocking warning may appear before saving.
+
 ### Supplier Record Fields
 
 | Section | Field | Notes |
@@ -189,6 +191,3 @@ When an event is edited, DataFlow **automatically recalculates and recreates** a
 ## Viewing Another User's Event
 
 Events belonging to other users are visible in the list but open in **read-only mode**. The window displays all data, but all fields are disabled and the only available button is **✖ Close**.
-
----
-[← Previous page](EN-05-SQDC-Analysis) | [Next page →](EN-07-KPI-Dashboard)

@@ -15,7 +15,7 @@ DataFlow supporta il lavoro contemporaneo di più utenti sullo stesso database. 
 Su un percorso di rete accessibile a tutti gli utenti (es. `\\server\DataFlow\`), creare la struttura:
 
 ```
-DataFlow_user\
+DataFlow\
 ├── Database\
 └── Attachments\
 ```
@@ -99,6 +99,3 @@ Se la cartella di rete non è raggiungibile all'avvio, DataFlow non trova il dat
 3. Se necessario, lavorare temporaneamente con una copia locale del database e riallinearla manualmente in seguito.
 
 DataFlow non gestisce in automatico i conflitti di merge tra due database che hanno evoluto indipendentemente.
-
----
-[← Pagina precedente](IT-08-Impostazioni-e-manutenzione) | [Pagina successiva →](IT-10-Problemi-comuni-e-soluzioni)

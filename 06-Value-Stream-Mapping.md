@@ -115,6 +115,8 @@ Il tab Derisking non registra eventi economici ma costruisce un **registro di fo
 2. Fare clic su **➕ Nuovo Evento**.
 3. Si apre la finestra **"Nuovo Fornitore"**.
 
+Durante la digitazione nel campo **Fornitore**, DataFlow può proporre nomi già presenti in RdO o Derisking. Se il nome inserito è molto simile a uno esistente, prima del salvataggio può comparire un avviso non bloccante.
+
 ### Campi della scheda fornitore
 
 | Sezione | Campo | Note |
@@ -189,6 +191,3 @@ Quando si modifica un evento, DataFlow **ricalcola e ricrea automaticamente** tu
 ## Visualizzare un evento di un altro utente
 
 Gli eventi di altri utenti sono visibili nell'elenco ma si aprono in **modalità sola lettura**. Viene mostrata la finestra con tutti i dati, ma i campi sono disabilitati e l'unico pulsante disponibile è **✖ Chiudi**.
-
----
-[← Pagina precedente](IT-05-Analisi-SQDC) | [Pagina successiva →](IT-07-KPI-Dashboard)

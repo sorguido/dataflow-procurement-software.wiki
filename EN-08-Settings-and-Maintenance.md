@@ -19,7 +19,7 @@ The **"DataFlow Standard Location"** section shows the path of the active folder
 3. Click **OK**.
 4. A message informs you that the application must be restarted for the change to take effect.
 
-> **Warning:** changing the location does **automatically copy** the existing database.
+> **Warning:** changing the location does **not** automatically copy the existing database. Before restarting, manually copy the entire `DataFlow/` folder to the new location.
 
 ---
 
@@ -52,25 +52,31 @@ Settings are saved in `config.ini` under the `[AutoBackup]` section.
 
 ---
 
-## Interface Language
+## Language and Currency
 
 1. In the **"Language"** dropdown, select:
    - **Italiano**
    - **English**
-2. Click **💾 Save Language**.
-3. A message informs you that a restart is required for the language change to take effect.
+2. In the **"Currency"** dropdown, select:
+   - **None**
+   - **EUR**
+   - **USD**
+   - **GBP**
+   - **CHF**
+3. Click **💾 Save Settings**.
+4. A message informs you that a restart is required for the change to take effect.
 
-The language is saved in `config.ini` under the `language` key. After restarting, all menus, labels, and windows will be displayed in the selected language.
+The language and currency are saved in `config.ini`. After restarting, the selected language is applied to the interface and the selected currency is used for amount formatting where applicable.
 
 ---
 
 ## Configuration File
 
-Application settings are stored in the `config.ini` file, located in the same folder of Log files. The main sections are:
+Application settings are stored in the `config.ini` file, located in the same folder as the database (`DataFlow/`). The main sections are:
 
 | Section | Content |
 |---------|---------|
-| `[Settings]` | Language, database path, payment terms financial coefficient |
+| `[Settings]` | Language, currency, database path, payment terms financial coefficient |
 | `[AutoBackup]` | Enable/disable, hour, backup destination folder |
 | `[User]` | First name, last name, generated username |
 
@@ -85,7 +91,4 @@ Diagnostic logs are written automatically to:
 - **Windows:** `%LOCALAPPDATA%\DataFlow\dataflow.log`
 - **Linux:** `~/.local/share/DataFlow/dataflow.log`
 
-See the [Logs and Diagnostics](EN-13-Logs-and-Diagnostics) section for more details.
-
----
-[← Previous page](EN-07-KPI-Dashboard) | [Next page →](EN-09-Multi-User-Work)
+See the [Logs and Diagnostics](13-Logs-and-Diagnostics.md) section for more details.
