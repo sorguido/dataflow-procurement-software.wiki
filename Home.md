@@ -31,7 +31,7 @@ This guide is written for **end users** in the purchasing department: buyers, ca
 
 ## Application Version
 
-This guide refers to **DataFlow v2.1.0**. All screens and behaviors described are based on this version.
+This guide refers to **DataFlow v2.2.0**. All screens and behaviors described are based on this version.
 
 ## Interface Language
 

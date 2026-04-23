@@ -5,7 +5,7 @@
 Before contacting support, note the version of DataFlow you are running. The version is displayed in the footer of the main screen:
 
 ```
-v2.1.0 - Developed by Guido Sorarù © 2025–2026
+v2.2.0 - Developed by Guido Sorarù © 2025–2026
 ```
 
 ---
@@ -20,7 +20,7 @@ DataFlow is an open-source project. Bug reports and feature requests should be s
 
 Always include:
 
-1. **DataFlow version** (e.g. v2.1.0)
+1. **DataFlow version** (e.g. v2.2.0)
 2. **Operating system** (e.g. Windows 11 64-bit, Ubuntu 22.04)
 3. **Problem description**: what you were doing, what happened, and what you expected instead.
 4. **Steps to reproduce** (if known).

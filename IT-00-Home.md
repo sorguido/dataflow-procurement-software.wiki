@@ -31,7 +31,7 @@ Questa guida è indirizzata agli **utilizzatori finali** dell'ufficio acquisti: 
 
 ## Versione applicazione
 
-Questa guida si riferisce a **DataFlow v2.1.0**. Le schermate e i comportamenti descritti si basano su questa versione.
+Questa guida si riferisce a **DataFlow v2.2.0**. Le schermate e i comportamenti descritti si basano su questa versione.
 
 ## Lingua dell'interfaccia
 
