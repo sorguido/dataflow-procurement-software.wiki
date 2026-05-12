@@ -2,9 +2,9 @@
 
 ## How Database Sharing Works
 
-DataFlow supports concurrent use by multiple users on the same database. The mechanism relies on a shared SQLite file in a network folder (company server, NAS, or shared drive).
+DataFlow supports multi-user work by aggregating the buyer databases found in the same shared location. Each user keeps their own `DataFlow_username` folder with their own database, and the application reads other users' data in read-only mode when an aggregated view is needed.
 
-**No application server is required.** Each user runs their own installation of DataFlow on their own computer; everyone points to the same network folder where the database resides.
+**No application server is required.** Each user runs their own installation of DataFlow on their own computer; everyone points to the same network folder used as the common root.
 
 ---
 
@@ -12,15 +12,21 @@ DataFlow supports concurrent use by multiple users on the same database. The mec
 
 ### Step 1 – Prepare the Folder on the Server
 
-On a network path accessible to all users (e.g. `\\server\DataFlow\`), create the following structure:
+On a network path accessible to all users (e.g. `\\server\DataFlow\`), DataFlow uses a structure like this:
 
 ```
-DataFlow\
-├── Database\
-└── Attachments\
+\\server\DataFlow\
+├── DataFlow_john.smith\
+│   ├── Database\
+│   │   └── dataflow_db_john.smith.db
+│   └── Attachments\
+└── DataFlow_jane.brown\
+    ├── Database\
+    │   └── dataflow_db_jane.brown.db
+    └── Attachments\
 ```
 
-If a user's database already exists, copy the `dataflow_db.db` file into `DataFlow\Database\`.
+If a user's DataFlow folder already exists, copy it into the shared root while preserving the `DataFlow_username\Database\dataflow_db_username.db` structure.
 
 ### Step 2 – Configure Each Workstation
 
@@ -28,7 +34,7 @@ On each computer:
 
 1. Open DataFlow.
 2. Go to **⚙️ Settings**.
-3. Click **📁 Change DataFlow Location...** and select the network folder (e.g. `\\server\DataFlow\`).
+3. Click **📁 Change DataFlow Location...** and select the network root folder (e.g. `\\server\DataFlow\`).
 4. Restart DataFlow.
 
 ### Step 3 – Verify User Identity
@@ -69,16 +75,16 @@ Every user can see **all data from all users**, subject to the following restric
 In the advanced filters panel, the **User** field lets you filter to see only one specific buyer's RFQs, or all of them at once.
 
 - Select your own name to see only your RFQs (searches the local database only).
-- Select **"(All Users)"** to see all buyers' RFQs (aggregated search across all databases in the same `Database/` folder).
+- Select **"(All Users)"** to see all buyers' RFQs (aggregated search across the databases in the `DataFlow_username/Database/` folders under the same shared root).
 - Select a colleague's name to see only their RFQs.
 
 ---
 
 ## Multiple Databases in the Same Folder
 
-DataFlow also supports an advanced sharing variant: each user can have their **own separate database file** inside the same `Database/` folder. In this case, the **aggregated search** function reads all `*.db` files in the folder and presents them to the user as if they were one (other users' data is read-only).
+DataFlow supports sharing through **separate databases per user** in each user's `DataFlow_username/Database/` folder. In this case, the **aggregated search** function reads the databases found in the standard user folders and presents them as a single view (other users' data is read-only).
 
-This mode activates automatically when each user points to the same network folder but created their own database locally and then copied it there.
+This mode activates automatically when each user points to the same shared network root. Databases copied outside the standard structure are not included in the aggregated view.
 
 ---
 

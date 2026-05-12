@@ -8,7 +8,9 @@ DataFlow runs on **Windows 10/11** and **Linux** (any distribution with a graphi
 
 ## First Launch
 
-On the very first launch, DataFlow displays an identity setup window. You must enter your **First Name** and **Last Name** before the application can be used.
+On the very first launch, DataFlow first displays the license acceptance window. In this window you can also choose the initial interface language (**English** or **Italiano**). After accepting the license, DataFlow continues with identity setup.
+
+You must enter your **First Name** and **Last Name** before the application can be used.
 
 ### Setting Up Your Identity
 
@@ -30,12 +32,12 @@ After the identity is configured, a brief startup screen appears while the appli
 
 ## Folder Structure Created Automatically
 
-DataFlow automatically creates the following structure in the configured location (default: `Documents/DataFlow/`):
+DataFlow automatically creates the following structure in the configured location (by default in Documents on Windows and in the user home folder on Linux):
 
 ```
-DataFlow/
+DataFlow_username/
 ├── Database/
-│   └── dataflow_db.db          ← main database
+│   └── dataflow_db_username.db     ← main database
 └── Attachments/
     └── {RFQ number}/           ← attachments for each RFQ
 ```

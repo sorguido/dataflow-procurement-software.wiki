@@ -8,7 +8,9 @@ DataFlow funziona su **Windows 10/11** e **Linux** (distribuzione con desktop gr
 
 ## Primo avvio
 
-Al primo avvio, DataFlow mostra una finestra di configurazione identità. È necessario inserire **Nome** e **Cognome** prima di poter utilizzare l'applicazione.
+Al primo avvio, DataFlow mostra prima la finestra di accettazione della licenza. In questa finestra è possibile scegliere anche la lingua iniziale dell'interfaccia (**English** o **Italiano**). Dopo l'accettazione, DataFlow prosegue con la configurazione dell'identità.
+
+È necessario inserire **Nome** e **Cognome** prima di poter utilizzare l'applicazione.
 
 ### Impostare la propria identità
 
@@ -30,12 +32,12 @@ Dopo la configurazione dell'identità, compare brevemente una schermata di avvio
 
 ## Struttura cartelle creata automaticamente
 
-DataFlow crea automaticamente la seguente struttura nella posizione configurata (default: `Documenti/DataFlow/`):
+DataFlow crea automaticamente la seguente struttura nella posizione configurata (di default nei Documenti su Windows e nella cartella utente su Linux):
 
 ```
-DataFlow/
+DataFlow_nomeutente/
 ├── Database/
-│   └── dataflow_db.db          ← database principale
+│   └── dataflow_db_nomeutente.db   ← database principale
 └── Attachments/
     └── {numero RdO}/           ← allegati per ogni RdO
 ```

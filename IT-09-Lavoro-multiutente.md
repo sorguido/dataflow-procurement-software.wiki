@@ -2,9 +2,9 @@
 
 ## Come funziona la condivisione del database
 
-DataFlow supporta il lavoro contemporaneo di più utenti sullo stesso database. Il meccanismo si basa su un file SQLite condiviso in una cartella di rete (server aziendale, NAS, cartella condivisa).
+DataFlow supporta il lavoro multiutente aggregando i database dei buyer presenti nella stessa posizione condivisa. Ogni utente mantiene la propria cartella `DataFlow_nomeutente`, con il proprio database, e l'applicazione legge i dati degli altri utenti in sola lettura quando serve una vista di insieme.
 
-**Non è necessario un server applicativo.** Ogni utente ha la propria installazione di DataFlow sul proprio computer; tutti puntano alla stessa cartella di rete dove risiede il database.
+**Non è necessario un server applicativo.** Ogni utente ha la propria installazione di DataFlow sul proprio computer; tutti puntano alla stessa cartella di rete usata come radice comune.
 
 ---
 
@@ -12,15 +12,21 @@ DataFlow supporta il lavoro contemporaneo di più utenti sullo stesso database. 
 
 ### Passo 1 – Preparare la cartella sul server
 
-Su un percorso di rete accessibile a tutti gli utenti (es. `\\server\DataFlow\`), creare la struttura:
+Su un percorso di rete accessibile a tutti gli utenti (es. `\\server\DataFlow\`), DataFlow usa una struttura di questo tipo:
 
 ```
-DataFlow\
-├── Database\
-└── Attachments\
+\\server\DataFlow\
+├── DataFlow_mario.rossi\
+│   ├── Database\
+│   │   └── dataflow_db_mario.rossi.db
+│   └── Attachments\
+└── DataFlow_luisa.bianchi\
+    ├── Database\
+    │   └── dataflow_db_luisa.bianchi.db
+    └── Attachments\
 ```
 
-Se esiste già un database di un utente, copiare il file `dataflow_db.db` in `DataFlow\Database\`.
+Se esiste già una cartella DataFlow di un utente, copiarla nella radice condivisa mantenendo la struttura `DataFlow_nomeutente\Database\dataflow_db_nomeutente.db`.
 
 ### Passo 2 – Configurare ogni workstation
 
@@ -28,7 +34,7 @@ Su ogni computer:
 
 1. Aprire DataFlow.
 2. Andare in **⚙️ Impostazioni**.
-3. Fare clic su **📁 Cambia Posizione DataFlow...** e selezionare la cartella di rete (es. `\\server\DataFlow\`).
+3. Fare clic su **📁 Cambia Posizione DataFlow...** e selezionare la cartella di rete radice (es. `\\server\DataFlow\`).
 4. Riavviare DataFlow.
 
 ### Passo 3 – Verificare l'identità utente
@@ -69,16 +75,16 @@ La **modalità sola lettura** viene segnalata da:
 Nella barra dei filtri avanzati, il campo **Utente** permette di filtrare per vedere solo le RdO di uno specifico buyer o di tutti contemporaneamente.
 
 - Selezionare il proprio nome per vedere solo le proprie RdO (ricerca solo nel database locale).
-- Selezionare **"(Tutti gli Utenti)"** per vedere le RdO di tutti i buyer (ricerca aggregata su tutti i database nella stessa cartella `Database/`).
+- Selezionare **"(Tutti gli Utenti)"** per vedere le RdO di tutti i buyer (ricerca aggregata sui database nelle cartelle `DataFlow_nomeutente/Database/` presenti nella stessa radice condivisa).
 - Selezionare il nome di un collega per vedere solo le sue RdO.
 
 ---
 
 ## Database multipli nella stessa cartella
 
-DataFlow supporta una variante avanzata della condivisione: ogni utente può avere il **proprio file di database separato** dentro la stessa cartella `Database/`. In questo caso, la funzione di **ricerca aggregata** legge tutti i file `*.db` presenti nella cartella e li presenta all'utente come se fossero uno solo (in sola lettura per i dati degli altri).
+DataFlow supporta la condivisione tramite **database separati per utente** nelle rispettive cartelle `DataFlow_nomeutente/Database/`. In questo caso, la funzione di **ricerca aggregata** legge i database presenti nelle cartelle utente standard e li presenta come una vista unica (in sola lettura per i dati degli altri).
 
-Questa modalità si attiva automaticamente quando ogni utente punta alla stessa cartella di rete ma ha creato il proprio database localmente e poi lo ha copiato lì.
+Questa modalità si attiva automaticamente quando ogni utente punta alla stessa cartella di rete radice. Database copiati in posizioni diverse dalla struttura standard non vengono considerati nella vista aggregata.
 
 ---
 
